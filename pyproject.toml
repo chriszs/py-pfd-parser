@@ -1,5 +1,5 @@
 [project]
-name = "py-pdf-parser"
+name = "pfdparser"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"

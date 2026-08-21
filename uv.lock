@@ -367,7 +367,7 @@ wheels = [
 ]
 
 [[package]]
-name = "py-pdf-parser"
+name = "pfdparser"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
